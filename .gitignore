@@ -1,0 +1,12 @@
+# Generated content - regenerate with .\generate.ps1
+src/
+pom.xml
+.fixture-ready
+
+# IDE noise
+.idea/
+*.iml
+target/
+build/
+out/
+.DS_Store
